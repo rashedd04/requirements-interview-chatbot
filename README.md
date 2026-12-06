@@ -55,3 +55,4 @@ The "Cool Ski Resorts" case description embedded in `main.py` was provided with 
 ## Licence
 
 MIT (see `LICENSE`).
+
